@@ -1,9 +1,9 @@
 
 ******Customer Churn Analysis & Prediction**
 **Project Overview**
-****
+
 Customer churn is a major challenge for subscription-based businesses. This project focuses on analyzing customer behavior and developing machine learning models to predict customer churn and identify key factors contributing to customer attrition. The objective is to provide actionable insights that can help organizations improve customer retention strategies.
-**
+
 **Objectives****
 
 Perform exploratory data analysis to understand churn patterns
@@ -15,7 +15,7 @@ Build and evaluate machine learning models for churn prediction
 Identify key features influencing churn
 
 Translate analytical results into business recommendations
-**
+
 **Dataset****
 
 Telco Customer Churn Dataset
